@@ -1,77 +1,143 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="no">
 <head>
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fjordkafé - kvalitet i hver kopp, med mat, drikke og dessert inspirert av fjorden.">
+    <title>Fjordkafé</title>
     <link rel="stylesheet" href="style.css">
     <link rel="shortcut icon" href="images/Fjordkafe_logo_ai.png" type="image/x-icon">
-    <title>Fjordkafe</title>
 </head>
 <body>
-    <header>
-        <div class="logotxt">
-            <h1 id="title-navbar">Fjordkafè</h1>
-            <img id="logoimg" src="images/Fjordkafe_logo_ai.png" alt="logopng">
-            <p id="slogan">Kvalitet i hver kopp</p>
+    <header class="hero">
+        <div class="hero__content">
+            <img class="hero__logo" src="images/Fjordkafe_logo_ai.png" alt="Fjordkafé logo">
+            <h1 class="site-title">Fjordkafé</h1>
+            <p class="site-tagline">Kvalitet i hver kopp</p>
         </div>
-            <div class="dagensbox">
-            <h2 id="dagens-title">Dagens=<span>Tang-tè</span></h2>
-                <img id="dagensimg" src="images/menyicon/brakkvannicon.png" alt="dagens-kaffe"></div>
     </header>
-            <div class="menybox">
-                <h2 id="meny-title">Meny;</h2>
-                <button class="meny-buttons" id="btn-mat">Mat</button>
-                <div class="meny-liste" id="mat-meny">
-                    <ul>
-                        <li>Sjøpølse= <span>179 kr</span></li>
-                            <img id="meny-mat-img1" src="images/menyicon/sjøpølseicon.png" alt="sjøpølse">
-                        <li>KråkeBurger= <span>199 kr</span></li>
-                            <img id="meny-mat-img2" src="images/menyicon/kråkebolleburger.png" alt="kråkeburger">
-                        <li>Tarepasta= <span>189 kr</span></li>
-                            <img id="meny-mat-img3" src="images/menyicon/tarepastaicon.png" alt="tarepasta">
-                    </ul>
-                </div>
-                <button class="meny-buttons" id="btn-drikke">Drikke</button>
-                <div class="meny-liste" id="drikke-meny">
-                    <ul>
-                        <li>FjordPils= <span>179 kr</span></li>
-                            <img id="meny-drikke-img1" src="images/menyicon/fjordpilsicon.png" alt="fjordpils">
-                        <li>SkjærCider= <span>199 kr</span></li>
-                            <img id="meny-drikke-img2" src="images/menyicon/skjærcidericon.png" alt="skjærcider">
-                        <li>BrakkVann= <span>189 kr</span></li>
-                            <img id="meny-drikke-img3" src="images/menyicon/brakkvannicon.png" alt="brakkvann">
-                    </ul>
-                </div>
-                <button class="meny-buttons" id="btn-dessert">Dessèrt</button>
-                <div class="meny-liste" id="dessert-meny">
-                    <ul>
-                        <li>Skjellkake= <span>179 kr</span></li>
-                            <img id="meny-dessert-img1" src="images/menyicon/dessertmenyicon1.png" alt="skjellkake">
-                        <li>Holmebolle= <span>199 kr</span></li>
-                            <img id="meny-dessert-img2" src="images/menyicon/dessertmenyicon2.png" alt="holmebolle">
-                        <li>KrabbeSorbèt= <span>189 kr</span></li>
-                            <img id="meny-dessert-img3" src="images/menyicon/dessertmenyicon3.png" alt="krabbesorbet">
-                    </ul>
-                </div>                
+
+    <main class="container">
+        <section class="special-card" aria-labelledby="dagens-tittel">
+            <div class="special-card__text">
+                <p class="eyebrow">Dagens anbefaling</p>
+                <h2 id="dagens-tittel">Tang-te</h2>
             </div>
-        </div>    
-        <div class="Kontaktbox">    
-            <h1 class="kontakt_tittel" id="kontakt-tittel">Kontakt;</h1>
-                <div class="kontakt-para1">
-                <p id="kontakt-email">fjordkafè@gmail.com</p>
-                <p id="kontakt-adresse">Fjordvegen 666</p>
+            <img class="special-card__image" src="images/menyicon/brakkvannicon.png" alt="Illustrasjon av dagens anbefaling, Tang-te">
+        </section>
+
+        <section class="menu-section" aria-labelledby="meny-tittel">
+            <h2 id="meny-tittel" class="section-title">Meny</h2>
+
+            <div class="menu-group">
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mat-meny">
+                    Mat
+                </button>
+                <div class="menu-panel" id="mat-meny" hidden>
+                    <article class="menu-item">
+                        <img src="images/menyicon/sjøpølseicon.png" alt="Illustrasjon av retten Sjøpølse">
+                        <dl>
+                            <dt>Sjøpølse</dt>
+                            <dd>179 kr</dd>
+                        </dl>
+                    </article>
+
+                    <article class="menu-item">
+                        <img src="images/menyicon/kråkebolleburger.png" alt="Illustrasjon av retten Kråkeburger">
+                        <dl>
+                            <dt>Kråkeburger</dt>
+                            <dd>199 kr</dd>
+                        </dl>
+                    </article>
+
+                    <article class="menu-item">
+                        <img src="images/menyicon/tarepastaicon.png" alt="Illustrasjon av retten Tarepasta">
+                        <dl>
+                            <dt>Tarepasta</dt>
+                            <dd>189 kr</dd>
+                        </dl>
+                    </article>
                 </div>
-            <h1 class="kontakt_tittel" id="åpningstider-tittel">Åpningstider;</h1>
-                <div class="åpningstider_para1">
-                <p id="åpningstider">Man-Fre= 08:00-22:00</p>
-                <p id="åpningstider2">Lør-Søn= 10:00-02:00</p>
+            </div>
+
+            <div class="menu-group">
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="drikke-meny">
+                    Drikke
+                </button>
+                <div class="menu-panel" id="drikke-meny" hidden>
+                    <article class="menu-item">
+                        <img src="images/menyicon/fjordpilsicon.png" alt="Illustrasjon av drikken Fjordpils">
+                        <dl>
+                            <dt>Fjordpils</dt>
+                            <dd>179 kr</dd>
+                        </dl>
+                    </article>
+
+                    <article class="menu-item">
+                        <img src="images/menyicon/skjærcidericon.png" alt="Illustrasjon av drikken Skjærcider">
+                        <dl>
+                            <dt>Skjærcider</dt>
+                            <dd>199 kr</dd>
+                        </dl>
+                    </article>
+
+                    <article class="menu-item">
+                        <img src="images/menyicon/brakkvannicon.png" alt="Illustrasjon av drikken Brakkvann">
+                        <dl>
+                            <dt>Brakkvann</dt>
+                            <dd>189 kr</dd>
+                        </dl>
+                    </article>
                 </div>
-        </div>
-            
-            
-    
-    
+            </div>
+
+            <div class="menu-group">
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="dessert-meny">
+                    Dessert
+                </button>
+                <div class="menu-panel" id="dessert-meny" hidden>
+                    <article class="menu-item">
+                        <img src="images/menyicon/dessertmenyicon1.png" alt="Illustrasjon av desserten Skjellkake">
+                        <dl>
+                            <dt>Skjellkake</dt>
+                            <dd>179 kr</dd>
+                        </dl>
+                    </article>
+
+                    <article class="menu-item">
+                        <img src="images/menyicon/dessertmenyicon2.png" alt="Illustrasjon av desserten Holmebolle">
+                        <dl>
+                            <dt>Holmebolle</dt>
+                            <dd>199 kr</dd>
+                        </dl>
+                    </article>
+
+                    <article class="menu-item">
+                        <img src="images/menyicon/dessertmenyicon3.png" alt="Illustrasjon av desserten Krabbesorbet">
+                        <dl>
+                            <dt>Krabbesorbet</dt>
+                            <dd>189 kr</dd>
+                        </dl>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <section class="info-card" aria-labelledby="kontakt-tittel">
+            <h2 id="kontakt-tittel">Kontakt</h2>
+            <p><a href="mailto:fjordkafe@gmail.com">fjordkafe@gmail.com</a></p>
+            <p>Fjordvegen 666</p>
+        </section>
+
+        <section class="info-card" aria-labelledby="apningstider-tittel">
+            <h2 id="apningstider-tittel">Åpningstider</h2>
+            <p>Mandag-fredag: 08:00-22:00</p>
+            <p>Lørdag-søndag: 10:00-02:00</p>
+        </section>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
 </html>
